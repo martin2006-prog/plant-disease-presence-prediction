@@ -217,7 +217,6 @@ These are proposed next steps, not features implemented in the current notebook:
 
 **Martin George**  
 B.Tech — Lovely Professional University  
-Course project: Predictive Analytics (INT234)
 
 ---
 
